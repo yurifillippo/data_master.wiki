@@ -2,7 +2,7 @@ Id da assinatura: 91436e17-b4ee-47a3-b2b3-097d4a28b75b
 
 ### # Storage account 
 
-# datalakedtm:
+datalakedtm:
 
 Contêineres:
     - bronze
