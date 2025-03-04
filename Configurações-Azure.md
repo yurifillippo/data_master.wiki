@@ -2,40 +2,42 @@ Id da assinatura: 91436e17-b4ee-47a3-b2b3-097d4a28b75b
 
 ### # Storage account 
 
-datalakedtm:
+# datalakedtm:
 
 Contêineres:
-    - bronze
 
-          Write
+**bronze**
 
-          Blob SAS token: sp=w&st=2024-10-20T01:12:46Z&se=2026-10-20T09:12:46Z&spr=https&sv=2022-11-02&sr=c&sig=YRAa99w63iWPA63Jkdif3Ds6ydtknOn2dCxh800MgOo%3D
-          Blob SAS URL: https://datalake1datamaster.blob.core.windows.net/bronze?sp=w&st=2024-10-20T01:12:46Z&se=2026-10-20T09:12:46Z&spr=https&sv=2022-11-02&sr=c&sig=YRAa99w63iWPA63Jkdif3Ds6ydtknOn2dCxh800MgOo%3D
+Write
 
-
-          Read
-
-          Blob SAS token: sp=r&st=2024-10-20T01:12:46Z&se=2026-10-20T09:12:46Z&spr=https&sv=2022-11-02&sr=c&sig=sdKzpGizXU2cdeNDj9yagYeJWUisoSqfLUo3gjz7o98%3D
-          Blob SAS URL: https://datalake1datamaster.blob.core.windows.net/bronze?sp=r&st=2024-10-20T01:12:46Z&se=2026-10-20T09:12:46Z&spr=https&sv=2022-11-02&sr=c&sig=sdKzpGizXU2cdeNDj9yagYeJWUisoSqfLUo3gjz7o98%3D
-
-    - silver
-          Write
-
-          Blob SAS token: sp=w&st=2024-10-20T01:16:37Z&se=2026-10-20T09:16:37Z&spr=https&sv=2022-11-02&sr=c&sig=H1ZtgCjisOnrJBBhcGmBOC4syiyRBH2Am%2B0JwrKut8I%3D
-          Blob SAS URL: https://datalake1datamaster.blob.core.windows.net/silver?sp=w&st=2024-10-20T01:16:37Z&se=2026-10-20T09:16:37Z&spr=https&sv=2022-11-02&sr=c&sig=H1ZtgCjisOnrJBBhcGmBOC4syiyRBH2Am%2B0JwrKut8I%3D
+Blob SAS token: sp=w&st=2024-10-20T01:12:46Z&se=2026-10-20T09:12:46Z&spr=https&sv=2022-11-02&sr=c&sig=YRAa99w63iWPA63Jkdif3Ds6ydtknOn2dCxh800MgOo%3D
+Blob SAS URL: https://datalake1datamaster.blob.core.windows.net/bronze?sp=w&st=2024-10-20T01:12:46Z&se=2026-10-20T09:12:46Z&spr=https&sv=2022-11-02&sr=c&sig=YRAa99w63iWPA63Jkdif3Ds6ydtknOn2dCxh800MgOo%3D
 
 
-          Read
+Read
 
-          Blob SAS token: sp=r&st=2024-10-20T01:16:37Z&se=2026-10-20T09:16:37Z&spr=https&sv=2022-11-02&sr=c&sig=aKDkrmf%2BsK7AWJHKm2PGrxLA%2BocgR549%2Byt1KgAd2XI%3D
-          Blob SAS URL: https://datalake1datamaster.blob.core.windows.net/silver?sp=r&st=2024-10-20T01:16:37Z&se=2026-10-20T09:16:37Z&spr=https&sv=2022-11-02&sr=c&sig=aKDkrmf%2BsK7AWJHKm2PGrxLA%2BocgR549%2Byt1KgAd2XI%3D
+Blob SAS token: sp=r&st=2024-10-20T01:12:46Z&se=2026-10-20T09:12:46Z&spr=https&sv=2022-11-02&sr=c&sig=sdKzpGizXU2cdeNDj9yagYeJWUisoSqfLUo3gjz7o98%3D
+Blob SAS URL: https://datalake1datamaster.blob.core.windows.net/bronze?sp=r&st=2024-10-20T01:12:46Z&se=2026-10-20T09:12:46Z&spr=https&sv=2022-11-02&sr=c&sig=sdKzpGizXU2cdeNDj9yagYeJWUisoSqfLUo3gjz7o98%3D
 
-    - gold
+**silver**
 
-          Write
+Write
 
-          Blob SAS token: sp=w&st=2024-10-20T01:17:33Z&se=2026-10-20T09:17:33Z&spr=https&sv=2022-11-02&sr=c&sig=NIhMm3Rtal%2BdLncppcF2q9qPXv8TTtDZE%2FfPLcGPo%2FQ%3D
-          Blob SAS URL: https://datalake1datamaster.blob.core.windows.net/gold?sp=w&st=2024-10-20T01:17:33Z&se=2026-10-20T09:17:33Z&spr=https&sv=2022-11-02&sr=c&sig=NIhMm3Rtal%2BdLncppcF2q9qPXv8TTtDZE%2FfPLcGPo%2FQ%3D
+Blob SAS token: sp=w&st=2024-10-20T01:16:37Z&se=2026-10-20T09:16:37Z&spr=https&sv=2022-11-02&sr=c&sig=H1ZtgCjisOnrJBBhcGmBOC4syiyRBH2Am%2B0JwrKut8I%3D
+Blob SAS URL: https://datalake1datamaster.blob.core.windows.net/silver?sp=w&st=2024-10-20T01:16:37Z&se=2026-10-20T09:16:37Z&spr=https&sv=2022-11-02&sr=c&sig=H1ZtgCjisOnrJBBhcGmBOC4syiyRBH2Am%2B0JwrKut8I%3D
+
+
+Read
+
+Blob SAS token: sp=r&st=2024-10-20T01:16:37Z&se=2026-10-20T09:16:37Z&spr=https&sv=2022-11-02&sr=c&sig=aKDkrmf%2BsK7AWJHKm2PGrxLA%2BocgR549%2Byt1KgAd2XI%3D
+Blob SAS URL: https://datalake1datamaster.blob.core.windows.net/silver?sp=r&st=2024-10-20T01:16:37Z&se=2026-10-20T09:16:37Z&spr=https&sv=2022-11-02&sr=c&sig=aKDkrmf%2BsK7AWJHKm2PGrxLA%2BocgR549%2Byt1KgAd2XI%3D
+
+**gold**
+
+Write
+
+Blob SAS token: sp=w&st=2024-10-20T01:17:33Z&se=2026-10-20T09:17:33Z&spr=https&sv=2022-11-02&sr=c&sig=NIhMm3Rtal%2BdLncppcF2q9qPXv8TTtDZE%2FfPLcGPo%2FQ%3D
+Blob SAS URL: https://datalake1datamaster.blob.core.windows.net/gold?sp=w&st=2024-10-20T01:17:33Z&se=2026-10-20T09:17:33Z&spr=https&sv=2022-11-02&sr=c&sig=NIhMm3Rtal%2BdLncppcF2q9qPXv8TTtDZE%2FfPLcGPo%2FQ%3D
 
 
           Read
@@ -47,7 +49,8 @@ Contêineres:
 # stagedatamaster:
 
 Contêineres:
-    - filedataimport
+
+**filedataimport**
 
 stagedatamaster_1729385543847
 Subscription ID: 91436e17-b4ee-47a3-b2b3-097d4a28b75b
