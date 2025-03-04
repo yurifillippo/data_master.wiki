@@ -40,10 +40,10 @@ Blob SAS token: sp=w&st=2024-10-20T01:17:33Z&se=2026-10-20T09:17:33Z&spr=https&s
 Blob SAS URL: https://datalake1datamaster.blob.core.windows.net/gold?sp=w&st=2024-10-20T01:17:33Z&se=2026-10-20T09:17:33Z&spr=https&sv=2022-11-02&sr=c&sig=NIhMm3Rtal%2BdLncppcF2q9qPXv8TTtDZE%2FfPLcGPo%2FQ%3D
 
 
-          Read
+Read
 
-          Blob SAS token: sp=r&st=2024-10-20T01:17:33Z&se=2026-10-20T09:17:33Z&spr=https&sv=2022-11-02&sr=c&sig=vYHzrW%2Fs0soibMhF9mAO1Z0CXQgqRTGC8J4JmnpWgXE%3D
-          Blob SAS URL: https://datalake1datamaster.blob.core.windows.net/gold?sp=r&st=2024-10-20T01:17:33Z&se=2026-10-20T09:17:33Z&spr=https&sv=2022-11-02&sr=c&sig=vYHzrW%2Fs0soibMhF9mAO1Z0CXQgqRTGC8J4JmnpWgXE%3D
+Blob SAS token: sp=r&st=2024-10-20T01:17:33Z&se=2026-10-20T09:17:33Z&spr=https&sv=2022-11-02&sr=c&sig=vYHzrW%2Fs0soibMhF9mAO1Z0CXQgqRTGC8J4JmnpWgXE%3D
+Blob SAS URL: https://datalake1datamaster.blob.core.windows.net/gold?sp=r&st=2024-10-20T01:17:33Z&se=2026-10-20T09:17:33Z&spr=https&sv=2022-11-02&sr=c&sig=vYHzrW%2Fs0soibMhF9mAO1Z0CXQgqRTGC8J4JmnpWgXE%3D
 
 
 # stagedatamaster:
