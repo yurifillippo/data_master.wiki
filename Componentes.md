@@ -72,3 +72,93 @@ DAG: create_table
 
 ![image](https://github.com/user-attachments/assets/df960a86-eb65-4046-bf21-b6cdc0eed16f)
 
+
+***
+
+
+### Prometheus
+
+* port: 9090
+* host: localhost
+
+![image](https://github.com/user-attachments/assets/ad1c6fbc-2d96-494f-831b-061dc25f9802)
+
+
+
+***
+
+
+### Grafana
+
+* port: 3000
+* host: localhost
+
+
+Dashboard monitoring_ingestion
+
+
+Dashboard resource_data
+
+
+***
+
+
+### Blob Storage
+
+**Blob Storage stagedatamaster**
+* Grupo de recurso: data_master
+* Localização: brazilsouth
+* Tipo de Conta: StorageV2 (uso geral v2)
+* Replicação: RA-GRS (armazenamento com redundância geográfica com acesso de leitura)
+
+
+Containers: 
+
+filedataimport
+* path: table_ingestion_files
+
+![image](https://github.com/user-attachments/assets/e7692350-0398-440e-9df1-2230db9053c3)
+
+
+**Blob Storage datalakedtm**
+
+* Grupo de recurso: data_master
+* Localização: brazilsouth
+* Tipo de Conta: StorageV2 (uso geral v2)
+* Replicação: RA-GRS (armazenamento com redundância geográfica com acesso de leitura)
+
+
+Containers: 
+
+* bronze
+
+![image](https://github.com/user-attachments/assets/1649f0f7-e1db-4479-8add-d710bc8ff97f)
+
+* silver
+
+![image](https://github.com/user-attachments/assets/a33fa201-39ab-4fae-8826-4b2c7934b5e3)
+
+* gold
+
+![image](https://github.com/user-attachments/assets/d7e061a5-9881-4ddd-b988-5950b134449d)
+
+
+***
+
+
+### Databricks
+
+* url: https://adb-2740266284098548.8.azuredatabricks.net/
+* local: Brazil South
+* Grupo de Recursos: databricks-rg-Workspace_Data_Master-gaftits7y4ecs
+* Tipo de preço: Standard (Apache Spark, Seguro com o Azure AD)
+
+
+Informações de computação:
+
+![image](https://github.com/user-attachments/assets/60357eae-329b-45c9-a062-6001f3959ac5)
+
+
+Configurações do spark:
+
+> spark.databricks.secret.key data_master_account_key spark.databricks.cluster.concurrentJobRunLimit 4 spark.hadoop.fs.azure.account.keyprovider.datalake1datamaster.dfs.core.windows.net org.apache.hadoop.fs.azurebfs.extensions.AzureKeyVaultProvider spark.databricks.secret.scope storage_datamaster fs.azure.account.key.datalakedtm.dfs.core.windows.net {{secrets/storage_datamaster/data_master_account_key}}
