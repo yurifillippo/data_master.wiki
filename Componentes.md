@@ -13,20 +13,20 @@ Consultas demo:
 
 > SELECT * FROM produtos_bancarios ;
 
-![image](https://github.com/user-attachments/assets/636334b2-fca8-475c-b7ab-7980ecfc9130)
+![image](https://github.com/user-attachments/assets/2ff6d6b3-8c08-46a0-bd83-891cd034a445)
 
 `--Tabela clientes_produtos`
 
 > select * from clientes_produtos ;
 
-![image](https://github.com/user-attachments/assets/64c822b2-52b4-4bd1-9cd5-b8945541a7bb)
+![image](https://github.com/user-attachments/assets/49ad8cc7-ebad-4d07-a918-5ad28159eaed)
 
 
 `--Tabela clientes`
 
 > select * from clientes ;
 
-![image](https://github.com/user-attachments/assets/04070f9e-cbb0-414f-a6ba-148cf603d0e8)
+![image](https://github.com/user-attachments/assets/1fab0546-2ae6-41ba-86f8-6d4a0e68b31c)
 
 
 `--Triggers`
@@ -50,7 +50,7 @@ Consultas demo:
 
 Path de exportação dos dados: - shared-volume:/var/lib/postgresql/exports
 
-![image](https://github.com/user-attachments/assets/1cc52c1d-972a-4517-8139-b4bf6c896619)
+![image](https://github.com/user-attachments/assets/9824e9e3-538d-45e0-a434-952020149483)
 
 
 ***
@@ -66,11 +66,11 @@ Path de exportação dos dados: - shared-volume:/var/lib/postgresql/exports
 
 DAG: schedule
 
-![image](https://github.com/user-attachments/assets/b7fa6c4e-a864-424c-b3d7-4da8b5571ff8)
+![image](https://github.com/user-attachments/assets/cb08ab34-1c25-4768-b294-16867f16b340)
 
 DAG: create_table
 
-![image](https://github.com/user-attachments/assets/df960a86-eb65-4046-bf21-b6cdc0eed16f)
+![image](https://github.com/user-attachments/assets/9be049b8-baf3-450a-9784-8b6841e08323)
 
 
 ***
@@ -81,7 +81,7 @@ DAG: create_table
 * port: 9090
 * host: localhost
 
-![image](https://github.com/user-attachments/assets/ad1c6fbc-2d96-494f-831b-061dc25f9802)
+![image](https://github.com/user-attachments/assets/bf21708c-128d-4106-a040-992efe9ff1c3)
 
 
 
@@ -117,7 +117,7 @@ Containers:
 filedataimport
 * path: table_ingestion_files
 
-![image](https://github.com/user-attachments/assets/e7692350-0398-440e-9df1-2230db9053c3)
+![image](https://github.com/user-attachments/assets/8e58217e-48fe-4531-9eba-7bece4d74481)
 
 
 **Blob Storage datalakedtm**
@@ -132,15 +132,15 @@ Containers:
 
 * bronze
 
-![image](https://github.com/user-attachments/assets/1649f0f7-e1db-4479-8add-d710bc8ff97f)
+![image](https://github.com/user-attachments/assets/68be9729-277f-4837-92f7-446327d05c33)
 
 * silver
 
-![image](https://github.com/user-attachments/assets/a33fa201-39ab-4fae-8826-4b2c7934b5e3)
+![image](https://github.com/user-attachments/assets/1576b24e-aff7-41b5-b694-9f0e0ed9d520)
 
 * gold
 
-![image](https://github.com/user-attachments/assets/d7e061a5-9881-4ddd-b988-5950b134449d)
+![image](https://github.com/user-attachments/assets/069b588c-f97a-4460-a5de-90ce85b2f4b1)
 
 
 ***
@@ -156,9 +156,29 @@ Containers:
 
 Informações de computação:
 
-![image](https://github.com/user-attachments/assets/60357eae-329b-45c9-a062-6001f3959ac5)
+![image](https://github.com/user-attachments/assets/cbb372b4-f45f-44a3-aeb7-b97729edfa86)
 
 
 Configurações do spark:
 
 > spark.databricks.secret.key data_master_account_key spark.databricks.cluster.concurrentJobRunLimit 4 spark.hadoop.fs.azure.account.keyprovider.datalake1datamaster.dfs.core.windows.net org.apache.hadoop.fs.azurebfs.extensions.AzureKeyVaultProvider spark.databricks.secret.scope storage_datamaster fs.azure.account.key.datalakedtm.dfs.core.windows.net {{secrets/storage_datamaster/data_master_account_key}}
+
+
+![image](https://github.com/user-attachments/assets/ae5cf297-9340-4a86-a361-655a505889d7)
+
+
+Bibliotecas:
+* azure-storage-blob – Tipo: PyPI
+
+
+
+***
+
+### Azure Monitor
+
+* Log Analytics: Workspace logsdatamaster
+
+![image](https://github.com/user-attachments/assets/2cdb02d1-2152-4a86-ae6a-6f0f92f5a92c)
+
+![image](https://github.com/user-attachments/assets/4468899b-7383-4bb8-ab54-c54640170a75)
+
