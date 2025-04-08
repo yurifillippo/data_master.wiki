@@ -43,4 +43,32 @@ Consultas demo:
 ![image](https://github.com/user-attachments/assets/7b8c51fe-246f-4f02-acef-0d217724df86)
 
 
+***
+
+
+### Server Linux
+
+Path de exportação dos dados: - shared-volume:/var/lib/postgresql/exports
+
+![image](https://github.com/user-attachments/assets/1cc52c1d-972a-4517-8139-b4bf6c896619)
+
+
+***
+
+
+### Airflow
+
+* port: 8080
+* host: localhost
+* user: admin
+* password: admin
+
+
+DAG: schedule
+
+![image](https://github.com/user-attachments/assets/b7fa6c4e-a864-424c-b3d7-4da8b5571ff8)
+
+DAG: create_table
+
+![image](https://github.com/user-attachments/assets/df960a86-eb65-4046-bf21-b6cdc0eed16f)
 
