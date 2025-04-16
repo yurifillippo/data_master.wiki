@@ -6,6 +6,6 @@
 
 ![image](https://github.com/user-attachments/assets/e89b664f-d835-4159-8c71-962b839491d2)
 
-### Tabelas
+### Tabelas Bronze
 
 ![image](https://github.com/user-attachments/assets/18e51f48-b741-496a-9a54-d1522f1e6938)
