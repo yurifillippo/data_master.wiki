@@ -20,3 +20,7 @@
 ### Tabelas Gold
 
 ![image]
+
+### Fluxo Template Ingestão
+
+![image]
